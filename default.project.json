@@ -1,0 +1,12 @@
+{
+  "name": "MeshOptimizerPlugin",
+  "tree": {
+    "$className": "Folder",
+    "PluginMain": {
+      "$path": "src/PluginMain.server.luau"
+    },
+    "MeshOptimizer": {
+      "$path": "src/MeshOptimizer.luau"
+    }
+  }
+}
